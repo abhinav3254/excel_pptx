@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Flask instance folder (useful if using app factory pattern)
+instance/
+
+# Environment variables
+.env
+.env.*
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Flask cache
+*.log
+*.pot
+*.mo
+
+# MyPy / Pylint / Bandit
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# SQLite database
+*.sqlite3
+*.db
+
+# VS Code settings (optional)
+.vscode/
+
+# macOS
+.DS_Store
+
+# virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Pip dependency files
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyCharm
+.idea/
+
+# Node (if using Node tools with Flask)
+node_modules/
+package-lock.json
+yarn.lock
+
+
+processed
+uploads
